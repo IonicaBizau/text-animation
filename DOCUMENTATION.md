@@ -2,21 +2,18 @@
 
 You can see below the API reference of this module.
 
-### `TextAnimation(options, callback)`
+### `TextAnimation(options, callback)` <sup><small><kbd>function</kbd></small></sup>
+
 Creates the animation with provided text.
 
 #### Params
-
 - **String|Object** `options`: The string value with the text that you want to animate or an object containing the following fields:
 
  - `text` (String): The text that you want to animate.
 
- - `end` (Function): The handler that will be called when the animation
-   is eneded. If the `callback` parameter is provided, then this
-   field will be overridden (default: an empty function).
+ - `end` (Function): The handler that will be called when the animation is eneded. If the `callback` parameter is provided, then this field will be overridden (default: an empty function).
 
- - `animation` (String): The animation type. Actually, this is one of
-   filenames from `lib/animations` directory (default: `"bottom-top"`).
+ - `animation` (String): The animation type. Actually, this is one of filenames from `lib/animations` directory (default: `"bottom-top"`).
 
  - `delay` (Number): The frame delay in milliseconds (default: `100`).
 
