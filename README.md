@@ -8,6 +8,20 @@
 
 > Create beautiful ASCII text animations using NodeJS.
 
+## :movie_camera: Demo
+
+![text-animation demo](/example/demo.svg "text-animation demo")
+
+
+This is how the [example](/example/index.js) looks in the terminal. To run it yourself:
+
+```sh
+git clone https://github.com/IonicaBizau/text-animation.git
+cd text-animation
+npm install
+node example
+```
+
 ## :cloud: Installation
 
 ```sh

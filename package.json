@@ -51,5 +51,33 @@
     "bloggify.js",
     "bloggify.json",
     "bloggify/"
-  ]
+  ],
+  "blah": {
+    "description": [
+      {
+        "h2": ":movie_camera: Demo"
+      },
+      {
+        "img": {
+          "source": "/example/demo.svg",
+          "title": "text-animation demo",
+          "alt": "text-animation demo"
+        }
+      },
+      {
+        "p": "This is how the [example](/example/index.js) looks in the terminal. To run it yourself:"
+      },
+      {
+        "code": {
+          "language": "sh",
+          "content": [
+            "git clone https://github.com/IonicaBizau/text-animation.git",
+            "cd text-animation",
+            "npm install",
+            "node example"
+          ]
+        }
+      }
+    ]
+  }
 }

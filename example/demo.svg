@@ -1,0 +1,444 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="536" height="320" viewBox="0 0 536 320">
+<rect width="100%" height="100%" rx="6" fill="#1e1e1e"/>
+<style>text{font-family:Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:14px;fill:#e5e5e5;white-space:pre}</style>
+<g display="none"><animate attributeName="display" values="inline;none;none" keyTimes="0;0.027;1" dur="3.7s" calcMode="discrete" repeatCount="indefinite"/>
+<text x="16" y="28" textLength="504.0" lengthAdjust="spacingAndGlyphs">╔══════════════════════════════════════════════════════════╗</text>
+<text x="16" y="44" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="60" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="76" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="92" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="108" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="124" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="140" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="156" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="172" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="188" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="204" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="220" textLength="504.0" lengthAdjust="spacingAndGlyphs">║       ___ ___         .__  .__                           ║</text>
+<text x="16" y="236" textLength="504.0" lengthAdjust="spacingAndGlyphs">║      /   |   \   ____ |  | |  |   ____                   ║</text>
+<text x="16" y="252" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     /    ~    \_/ __ \|  | |  |  /  _ \                  ║</text>
+<text x="16" y="268" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     \    Y    /\  ___/|  |_|  |_(  &lt;_&gt; )                 ║</text>
+<text x="16" y="284" textLength="504.0" lengthAdjust="spacingAndGlyphs">║      \___|_  /  \___  &gt;____/____/\____/ /\  /\  /\       ║</text>
+<text x="16" y="300" textLength="504.0" lengthAdjust="spacingAndGlyphs">╚═════       \/       \/                  \/  \/  \/ ══════╝</text>
+</g>
+<g display="none"><animate attributeName="display" values="none;inline;none;none" keyTimes="0;0.027;0.0541;1" dur="3.7s" calcMode="discrete" repeatCount="indefinite"/>
+<text x="16" y="28" textLength="504.0" lengthAdjust="spacingAndGlyphs">╔══════════════════════════════════════════════════════════╗</text>
+<text x="16" y="44" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="60" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="76" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="92" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="108" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="124" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="140" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="156" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="172" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="188" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="204" textLength="504.0" lengthAdjust="spacingAndGlyphs">║       ___ ___         .__  .__                           ║</text>
+<text x="16" y="220" textLength="504.0" lengthAdjust="spacingAndGlyphs">║      /   |   \   ____ |  | |  |   ____                   ║</text>
+<text x="16" y="236" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     /    ~    \_/ __ \|  | |  |  /  _ \                  ║</text>
+<text x="16" y="252" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     \    Y    /\  ___/|  |_|  |_(  &lt;_&gt; )                 ║</text>
+<text x="16" y="268" textLength="504.0" lengthAdjust="spacingAndGlyphs">║      \___|_  /  \___  &gt;____/____/\____/ /\  /\  /\       ║</text>
+<text x="16" y="284" textLength="504.0" lengthAdjust="spacingAndGlyphs">║            \/       \/                  \/  \/  \/       ║</text>
+<text x="16" y="300" textLength="504.0" lengthAdjust="spacingAndGlyphs">╚══════════════════════════════════════════════════════════╝</text>
+</g>
+<g display="none"><animate attributeName="display" values="none;inline;none;none" keyTimes="0;0.0541;0.0811;1" dur="3.7s" calcMode="discrete" repeatCount="indefinite"/>
+<text x="16" y="28" textLength="504.0" lengthAdjust="spacingAndGlyphs">╔══════════════════════════════════════════════════════════╗</text>
+<text x="16" y="44" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="60" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="76" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="92" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="108" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="124" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="140" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="156" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="172" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="188" textLength="504.0" lengthAdjust="spacingAndGlyphs">║       ___ ___         .__  .__                           ║</text>
+<text x="16" y="204" textLength="504.0" lengthAdjust="spacingAndGlyphs">║      /   |   \   ____ |  | |  |   ____                   ║</text>
+<text x="16" y="220" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     /    ~    \_/ __ \|  | |  |  /  _ \                  ║</text>
+<text x="16" y="236" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     \    Y    /\  ___/|  |_|  |_(  &lt;_&gt; )                 ║</text>
+<text x="16" y="252" textLength="504.0" lengthAdjust="spacingAndGlyphs">║      \___|_  /  \___  &gt;____/____/\____/ /\  /\  /\       ║</text>
+<text x="16" y="268" textLength="504.0" lengthAdjust="spacingAndGlyphs">║            \/       \/                  \/  \/  \/       ║</text>
+<text x="16" y="284" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="300" textLength="504.0" lengthAdjust="spacingAndGlyphs">╚══════════════════════════════════════════════════════════╝</text>
+</g>
+<g display="none"><animate attributeName="display" values="none;inline;none;none" keyTimes="0;0.0811;0.1081;1" dur="3.7s" calcMode="discrete" repeatCount="indefinite"/>
+<text x="16" y="28" textLength="504.0" lengthAdjust="spacingAndGlyphs">╔══════════════════════════════════════════════════════════╗</text>
+<text x="16" y="44" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="60" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="76" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="92" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="108" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="124" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="140" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="156" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="172" textLength="504.0" lengthAdjust="spacingAndGlyphs">║       ___ ___         .__  .__                           ║</text>
+<text x="16" y="188" textLength="504.0" lengthAdjust="spacingAndGlyphs">║      /   |   \   ____ |  | |  |   ____                   ║</text>
+<text x="16" y="204" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     /    ~    \_/ __ \|  | |  |  /  _ \                  ║</text>
+<text x="16" y="220" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     \    Y    /\  ___/|  |_|  |_(  &lt;_&gt; )                 ║</text>
+<text x="16" y="236" textLength="504.0" lengthAdjust="spacingAndGlyphs">║      \___|_  /  \___  &gt;____/____/\____/ /\  /\  /\       ║</text>
+<text x="16" y="252" textLength="504.0" lengthAdjust="spacingAndGlyphs">║            \/       \/                  \/  \/  \/       ║</text>
+<text x="16" y="268" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="284" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="300" textLength="504.0" lengthAdjust="spacingAndGlyphs">╚══════════════════════════════════════════════════════════╝</text>
+</g>
+<g display="none"><animate attributeName="display" values="none;inline;none;none" keyTimes="0;0.1081;0.1351;1" dur="3.7s" calcMode="discrete" repeatCount="indefinite"/>
+<text x="16" y="28" textLength="504.0" lengthAdjust="spacingAndGlyphs">╔══════════════════════════════════════════════════════════╗</text>
+<text x="16" y="44" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="60" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="76" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="92" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="108" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="124" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="140" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="156" textLength="504.0" lengthAdjust="spacingAndGlyphs">║       ___ ___         .__  .__                           ║</text>
+<text x="16" y="172" textLength="504.0" lengthAdjust="spacingAndGlyphs">║      /   |   \   ____ |  | |  |   ____                   ║</text>
+<text x="16" y="188" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     /    ~    \_/ __ \|  | |  |  /  _ \                  ║</text>
+<text x="16" y="204" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     \    Y    /\  ___/|  |_|  |_(  &lt;_&gt; )                 ║</text>
+<text x="16" y="220" textLength="504.0" lengthAdjust="spacingAndGlyphs">║      \___|_  /  \___  &gt;____/____/\____/ /\  /\  /\       ║</text>
+<text x="16" y="236" textLength="504.0" lengthAdjust="spacingAndGlyphs">║            \/       \/                  \/  \/  \/       ║</text>
+<text x="16" y="252" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="268" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="284" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="300" textLength="504.0" lengthAdjust="spacingAndGlyphs">╚══════════════════════════════════════════════════════════╝</text>
+</g>
+<g display="none"><animate attributeName="display" values="none;inline;none;none" keyTimes="0;0.1351;0.1622;1" dur="3.7s" calcMode="discrete" repeatCount="indefinite"/>
+<text x="16" y="28" textLength="504.0" lengthAdjust="spacingAndGlyphs">╔══════════════════════════════════════════════════════════╗</text>
+<text x="16" y="44" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="60" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="76" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="92" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="108" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="124" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="140" textLength="504.0" lengthAdjust="spacingAndGlyphs">║       ___ ___         .__  .__                           ║</text>
+<text x="16" y="156" textLength="504.0" lengthAdjust="spacingAndGlyphs">║      /   |   \   ____ |  | |  |   ____                   ║</text>
+<text x="16" y="172" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     /    ~    \_/ __ \|  | |  |  /  _ \                  ║</text>
+<text x="16" y="188" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     \    Y    /\  ___/|  |_|  |_(  &lt;_&gt; )                 ║</text>
+<text x="16" y="204" textLength="504.0" lengthAdjust="spacingAndGlyphs">║      \___|_  /  \___  &gt;____/____/\____/ /\  /\  /\       ║</text>
+<text x="16" y="220" textLength="504.0" lengthAdjust="spacingAndGlyphs">║            \/       \/                  \/  \/  \/       ║</text>
+<text x="16" y="236" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="252" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="268" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="284" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="300" textLength="504.0" lengthAdjust="spacingAndGlyphs">╚══════════════════════════════════════════════════════════╝</text>
+</g>
+<g display="none"><animate attributeName="display" values="none;inline;none;none" keyTimes="0;0.1622;0.1892;1" dur="3.7s" calcMode="discrete" repeatCount="indefinite"/>
+<text x="16" y="28" textLength="504.0" lengthAdjust="spacingAndGlyphs">╔══════════════════════════════════════════════════════════╗</text>
+<text x="16" y="44" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="60" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="76" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="92" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="108" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="124" textLength="504.0" lengthAdjust="spacingAndGlyphs">║       ___ ___         .__  .__                           ║</text>
+<text x="16" y="140" textLength="504.0" lengthAdjust="spacingAndGlyphs">║      /   |   \   ____ |  | |  |   ____                   ║</text>
+<text x="16" y="156" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     /    ~    \_/ __ \|  | |  |  /  _ \                  ║</text>
+<text x="16" y="172" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     \    Y    /\  ___/|  |_|  |_(  &lt;_&gt; )                 ║</text>
+<text x="16" y="188" textLength="504.0" lengthAdjust="spacingAndGlyphs">║      \___|_  /  \___  &gt;____/____/\____/ /\  /\  /\       ║</text>
+<text x="16" y="204" textLength="504.0" lengthAdjust="spacingAndGlyphs">║            \/       \/                  \/  \/  \/       ║</text>
+<text x="16" y="220" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="236" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="252" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="268" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="284" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="300" textLength="504.0" lengthAdjust="spacingAndGlyphs">╚══════════════════════════════════════════════════════════╝</text>
+</g>
+<g display="none"><animate attributeName="display" values="none;inline;none;none" keyTimes="0;0.1892;0.2162;1" dur="3.7s" calcMode="discrete" repeatCount="indefinite"/>
+<text x="16" y="28" textLength="504.0" lengthAdjust="spacingAndGlyphs">╔══════════════════════════════════════════════════════════╗</text>
+<text x="16" y="44" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="60" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="76" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="92" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="108" textLength="504.0" lengthAdjust="spacingAndGlyphs">║       ___ ___         .__  .__                           ║</text>
+<text x="16" y="124" textLength="504.0" lengthAdjust="spacingAndGlyphs">║      /   |   \   ____ |  | |  |   ____                   ║</text>
+<text x="16" y="140" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     /    ~    \_/ __ \|  | |  |  /  _ \                  ║</text>
+<text x="16" y="156" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     \    Y    /\  ___/|  |_|  |_(  &lt;_&gt; )                 ║</text>
+<text x="16" y="172" textLength="504.0" lengthAdjust="spacingAndGlyphs">║      \___|_  /  \___  &gt;____/____/\____/ /\  /\  /\       ║</text>
+<text x="16" y="188" textLength="504.0" lengthAdjust="spacingAndGlyphs">║            \/       \/                  \/  \/  \/       ║</text>
+<text x="16" y="204" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="220" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="236" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="252" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="268" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="284" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="300" textLength="504.0" lengthAdjust="spacingAndGlyphs">╚══════════════════════════════════════════════════════════╝</text>
+</g>
+<g display="none"><animate attributeName="display" values="none;inline;none;none" keyTimes="0;0.2162;0.2432;1" dur="3.7s" calcMode="discrete" repeatCount="indefinite"/>
+<text x="16" y="28" textLength="504.0" lengthAdjust="spacingAndGlyphs">╔══════════════════════════════════════════════════════════╗</text>
+<text x="16" y="44" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="60" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="76" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="92" textLength="504.0" lengthAdjust="spacingAndGlyphs">║       ___ ___         .__  .__                           ║</text>
+<text x="16" y="108" textLength="504.0" lengthAdjust="spacingAndGlyphs">║      /   |   \   ____ |  | |  |   ____                   ║</text>
+<text x="16" y="124" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     /    ~    \_/ __ \|  | |  |  /  _ \                  ║</text>
+<text x="16" y="140" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     \    Y    /\  ___/|  |_|  |_(  &lt;_&gt; )                 ║</text>
+<text x="16" y="156" textLength="504.0" lengthAdjust="spacingAndGlyphs">║      \___|_  /  \___  &gt;____/____/\____/ /\  /\  /\       ║</text>
+<text x="16" y="172" textLength="504.0" lengthAdjust="spacingAndGlyphs">║            \/       \/                  \/  \/  \/       ║</text>
+<text x="16" y="188" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="204" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="220" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="236" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="252" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="268" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="284" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="300" textLength="504.0" lengthAdjust="spacingAndGlyphs">╚══════════════════════════════════════════════════════════╝</text>
+</g>
+<g display="none"><animate attributeName="display" values="none;inline;none;none" keyTimes="0;0.2432;0.2703;1" dur="3.7s" calcMode="discrete" repeatCount="indefinite"/>
+<text x="16" y="28" textLength="504.0" lengthAdjust="spacingAndGlyphs">╔══════════════════════════════════════════════════════════╗</text>
+<text x="16" y="44" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="60" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="76" textLength="504.0" lengthAdjust="spacingAndGlyphs">║       ___ ___         .__  .__                           ║</text>
+<text x="16" y="92" textLength="504.0" lengthAdjust="spacingAndGlyphs">║      /   |   \   ____ |  | |  |   ____                   ║</text>
+<text x="16" y="108" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     /    ~    \_/ __ \|  | |  |  /  _ \                  ║</text>
+<text x="16" y="124" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     \    Y    /\  ___/|  |_|  |_(  &lt;_&gt; )                 ║</text>
+<text x="16" y="140" textLength="504.0" lengthAdjust="spacingAndGlyphs">║      \___|_  /  \___  &gt;____/____/\____/ /\  /\  /\       ║</text>
+<text x="16" y="156" textLength="504.0" lengthAdjust="spacingAndGlyphs">║            \/       \/                  \/  \/  \/       ║</text>
+<text x="16" y="172" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="188" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="204" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="220" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="236" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="252" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="268" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="284" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="300" textLength="504.0" lengthAdjust="spacingAndGlyphs">╚══════════════════════════════════════════════════════════╝</text>
+</g>
+<g display="none"><animate attributeName="display" values="none;inline;none;none" keyTimes="0;0.2703;0.2973;1" dur="3.7s" calcMode="discrete" repeatCount="indefinite"/>
+<text x="16" y="28" textLength="504.0" lengthAdjust="spacingAndGlyphs">╔══════════════════════════════════════════════════════════╗</text>
+<text x="16" y="44" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="60" textLength="504.0" lengthAdjust="spacingAndGlyphs">║       ___ ___         .__  .__                           ║</text>
+<text x="16" y="76" textLength="504.0" lengthAdjust="spacingAndGlyphs">║      /   |   \   ____ |  | |  |   ____                   ║</text>
+<text x="16" y="92" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     /    ~    \_/ __ \|  | |  |  /  _ \                  ║</text>
+<text x="16" y="108" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     \    Y    /\  ___/|  |_|  |_(  &lt;_&gt; )                 ║</text>
+<text x="16" y="124" textLength="504.0" lengthAdjust="spacingAndGlyphs">║      \___|_  /  \___  &gt;____/____/\____/ /\  /\  /\       ║</text>
+<text x="16" y="140" textLength="504.0" lengthAdjust="spacingAndGlyphs">║            \/       \/                  \/  \/  \/       ║</text>
+<text x="16" y="156" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="172" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="188" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="204" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="220" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="236" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="252" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="268" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="284" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="300" textLength="504.0" lengthAdjust="spacingAndGlyphs">╚══════════════════════════════════════════════════════════╝</text>
+</g>
+<g display="none"><animate attributeName="display" values="none;inline;none;none" keyTimes="0;0.2973;0.3243;1" dur="3.7s" calcMode="discrete" repeatCount="indefinite"/>
+<text x="16" y="28" textLength="504.0" lengthAdjust="spacingAndGlyphs">╔══════════════════════════════════════════════════════════╗</text>
+<text x="16" y="44" textLength="504.0" lengthAdjust="spacingAndGlyphs">║               __      __            .__       .___._.    ║</text>
+<text x="16" y="60" textLength="504.0" lengthAdjust="spacingAndGlyphs">║              /  \    /  \___________|  |    __| _/| |    ║</text>
+<text x="16" y="76" textLength="504.0" lengthAdjust="spacingAndGlyphs">║              \   \/\/   /  _ \_  __ \  |   / __ | | |    ║</text>
+<text x="16" y="92" textLength="504.0" lengthAdjust="spacingAndGlyphs">║               \        (  &lt;_&gt; )  | \/  |__/ /_/ |  \|    ║</text>
+<text x="16" y="108" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     /\  /\  /\ \__/\  / \____/|__|  |____/\____ |  __    ║</text>
+<text x="16" y="124" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     \/  \/  \/      \/                         \/  \/    ║</text>
+<text x="16" y="140" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="156" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="172" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="188" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="204" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="220" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="236" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="252" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="268" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="284" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="300" textLength="504.0" lengthAdjust="spacingAndGlyphs">╚══════════════════════════════════════════════════════════╝</text>
+</g>
+<g display="none"><animate attributeName="display" values="none;inline;none;none" keyTimes="0;0.3243;0.3514;1" dur="3.7s" calcMode="discrete" repeatCount="indefinite"/>
+<text x="16" y="28" textLength="504.0" lengthAdjust="spacingAndGlyphs">╔══════════════════════════════════════════════════════════╗</text>
+<text x="16" y="44" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="60" textLength="504.0" lengthAdjust="spacingAndGlyphs">║               __      __            .__       .___._.    ║</text>
+<text x="16" y="76" textLength="504.0" lengthAdjust="spacingAndGlyphs">║              /  \    /  \___________|  |    __| _/| |    ║</text>
+<text x="16" y="92" textLength="504.0" lengthAdjust="spacingAndGlyphs">║              \   \/\/   /  _ \_  __ \  |   / __ | | |    ║</text>
+<text x="16" y="108" textLength="504.0" lengthAdjust="spacingAndGlyphs">║               \        (  &lt;_&gt; )  | \/  |__/ /_/ |  \|    ║</text>
+<text x="16" y="124" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     /\  /\  /\ \__/\  / \____/|__|  |____/\____ |  __    ║</text>
+<text x="16" y="140" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     \/  \/  \/      \/                         \/  \/    ║</text>
+<text x="16" y="156" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="172" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="188" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="204" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="220" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="236" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="252" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="268" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="284" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="300" textLength="504.0" lengthAdjust="spacingAndGlyphs">╚══════════════════════════════════════════════════════════╝</text>
+</g>
+<g display="none"><animate attributeName="display" values="none;inline;none;none" keyTimes="0;0.3514;0.3784;1" dur="3.7s" calcMode="discrete" repeatCount="indefinite"/>
+<text x="16" y="28" textLength="504.0" lengthAdjust="spacingAndGlyphs">╔══════════════════════════════════════════════════════════╗</text>
+<text x="16" y="44" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="60" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="76" textLength="504.0" lengthAdjust="spacingAndGlyphs">║               __      __            .__       .___._.    ║</text>
+<text x="16" y="92" textLength="504.0" lengthAdjust="spacingAndGlyphs">║              /  \    /  \___________|  |    __| _/| |    ║</text>
+<text x="16" y="108" textLength="504.0" lengthAdjust="spacingAndGlyphs">║              \   \/\/   /  _ \_  __ \  |   / __ | | |    ║</text>
+<text x="16" y="124" textLength="504.0" lengthAdjust="spacingAndGlyphs">║               \        (  &lt;_&gt; )  | \/  |__/ /_/ |  \|    ║</text>
+<text x="16" y="140" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     /\  /\  /\ \__/\  / \____/|__|  |____/\____ |  __    ║</text>
+<text x="16" y="156" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     \/  \/  \/      \/                         \/  \/    ║</text>
+<text x="16" y="172" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="188" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="204" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="220" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="236" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="252" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="268" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="284" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="300" textLength="504.0" lengthAdjust="spacingAndGlyphs">╚══════════════════════════════════════════════════════════╝</text>
+</g>
+<g display="none"><animate attributeName="display" values="none;inline;none;none" keyTimes="0;0.3784;0.4054;1" dur="3.7s" calcMode="discrete" repeatCount="indefinite"/>
+<text x="16" y="28" textLength="504.0" lengthAdjust="spacingAndGlyphs">╔══════════════════════════════════════════════════════════╗</text>
+<text x="16" y="44" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="60" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="76" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="92" textLength="504.0" lengthAdjust="spacingAndGlyphs">║               __      __            .__       .___._.    ║</text>
+<text x="16" y="108" textLength="504.0" lengthAdjust="spacingAndGlyphs">║              /  \    /  \___________|  |    __| _/| |    ║</text>
+<text x="16" y="124" textLength="504.0" lengthAdjust="spacingAndGlyphs">║              \   \/\/   /  _ \_  __ \  |   / __ | | |    ║</text>
+<text x="16" y="140" textLength="504.0" lengthAdjust="spacingAndGlyphs">║               \        (  &lt;_&gt; )  | \/  |__/ /_/ |  \|    ║</text>
+<text x="16" y="156" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     /\  /\  /\ \__/\  / \____/|__|  |____/\____ |  __    ║</text>
+<text x="16" y="172" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     \/  \/  \/      \/                         \/  \/    ║</text>
+<text x="16" y="188" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="204" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="220" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="236" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="252" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="268" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="284" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="300" textLength="504.0" lengthAdjust="spacingAndGlyphs">╚══════════════════════════════════════════════════════════╝</text>
+</g>
+<g display="none"><animate attributeName="display" values="none;inline;none;none" keyTimes="0;0.4054;0.4324;1" dur="3.7s" calcMode="discrete" repeatCount="indefinite"/>
+<text x="16" y="28" textLength="504.0" lengthAdjust="spacingAndGlyphs">╔══════════════════════════════════════════════════════════╗</text>
+<text x="16" y="44" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="60" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="76" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="92" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="108" textLength="504.0" lengthAdjust="spacingAndGlyphs">║               __      __            .__       .___._.    ║</text>
+<text x="16" y="124" textLength="504.0" lengthAdjust="spacingAndGlyphs">║              /  \    /  \___________|  |    __| _/| |    ║</text>
+<text x="16" y="140" textLength="504.0" lengthAdjust="spacingAndGlyphs">║              \   \/\/   /  _ \_  __ \  |   / __ | | |    ║</text>
+<text x="16" y="156" textLength="504.0" lengthAdjust="spacingAndGlyphs">║               \        (  &lt;_&gt; )  | \/  |__/ /_/ |  \|    ║</text>
+<text x="16" y="172" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     /\  /\  /\ \__/\  / \____/|__|  |____/\____ |  __    ║</text>
+<text x="16" y="188" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     \/  \/  \/      \/                         \/  \/    ║</text>
+<text x="16" y="204" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="220" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="236" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="252" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="268" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="284" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="300" textLength="504.0" lengthAdjust="spacingAndGlyphs">╚══════════════════════════════════════════════════════════╝</text>
+</g>
+<g display="none"><animate attributeName="display" values="none;inline;none;none" keyTimes="0;0.4324;0.4595;1" dur="3.7s" calcMode="discrete" repeatCount="indefinite"/>
+<text x="16" y="28" textLength="504.0" lengthAdjust="spacingAndGlyphs">╔══════════════════════════════════════════════════════════╗</text>
+<text x="16" y="44" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="60" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="76" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="92" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="108" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="124" textLength="504.0" lengthAdjust="spacingAndGlyphs">║               __      __            .__       .___._.    ║</text>
+<text x="16" y="140" textLength="504.0" lengthAdjust="spacingAndGlyphs">║              /  \    /  \___________|  |    __| _/| |    ║</text>
+<text x="16" y="156" textLength="504.0" lengthAdjust="spacingAndGlyphs">║              \   \/\/   /  _ \_  __ \  |   / __ | | |    ║</text>
+<text x="16" y="172" textLength="504.0" lengthAdjust="spacingAndGlyphs">║               \        (  &lt;_&gt; )  | \/  |__/ /_/ |  \|    ║</text>
+<text x="16" y="188" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     /\  /\  /\ \__/\  / \____/|__|  |____/\____ |  __    ║</text>
+<text x="16" y="204" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     \/  \/  \/      \/                         \/  \/    ║</text>
+<text x="16" y="220" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="236" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="252" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="268" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="284" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="300" textLength="504.0" lengthAdjust="spacingAndGlyphs">╚══════════════════════════════════════════════════════════╝</text>
+</g>
+<g display="none"><animate attributeName="display" values="none;inline;none;none" keyTimes="0;0.4595;0.4865;1" dur="3.7s" calcMode="discrete" repeatCount="indefinite"/>
+<text x="16" y="28" textLength="504.0" lengthAdjust="spacingAndGlyphs">╔══════════════════════════════════════════════════════════╗</text>
+<text x="16" y="44" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="60" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="76" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="92" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="108" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="124" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="140" textLength="504.0" lengthAdjust="spacingAndGlyphs">║               __      __            .__       .___._.    ║</text>
+<text x="16" y="156" textLength="504.0" lengthAdjust="spacingAndGlyphs">║              /  \    /  \___________|  |    __| _/| |    ║</text>
+<text x="16" y="172" textLength="504.0" lengthAdjust="spacingAndGlyphs">║              \   \/\/   /  _ \_  __ \  |   / __ | | |    ║</text>
+<text x="16" y="188" textLength="504.0" lengthAdjust="spacingAndGlyphs">║               \        (  &lt;_&gt; )  | \/  |__/ /_/ |  \|    ║</text>
+<text x="16" y="204" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     /\  /\  /\ \__/\  / \____/|__|  |____/\____ |  __    ║</text>
+<text x="16" y="220" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     \/  \/  \/      \/                         \/  \/    ║</text>
+<text x="16" y="236" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="252" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="268" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="284" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="300" textLength="504.0" lengthAdjust="spacingAndGlyphs">╚══════════════════════════════════════════════════════════╝</text>
+</g>
+<g display="none"><animate attributeName="display" values="none;inline;none;none" keyTimes="0;0.4865;0.5135;1" dur="3.7s" calcMode="discrete" repeatCount="indefinite"/>
+<text x="16" y="28" textLength="504.0" lengthAdjust="spacingAndGlyphs">╔══════════════════════════════════════════════════════════╗</text>
+<text x="16" y="44" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="60" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="76" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="92" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="108" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="124" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="140" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="156" textLength="504.0" lengthAdjust="spacingAndGlyphs">║               __      __            .__       .___._.    ║</text>
+<text x="16" y="172" textLength="504.0" lengthAdjust="spacingAndGlyphs">║              /  \    /  \___________|  |    __| _/| |    ║</text>
+<text x="16" y="188" textLength="504.0" lengthAdjust="spacingAndGlyphs">║              \   \/\/   /  _ \_  __ \  |   / __ | | |    ║</text>
+<text x="16" y="204" textLength="504.0" lengthAdjust="spacingAndGlyphs">║               \        (  &lt;_&gt; )  | \/  |__/ /_/ |  \|    ║</text>
+<text x="16" y="220" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     /\  /\  /\ \__/\  / \____/|__|  |____/\____ |  __    ║</text>
+<text x="16" y="236" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     \/  \/  \/      \/                         \/  \/    ║</text>
+<text x="16" y="252" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="268" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="284" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="300" textLength="504.0" lengthAdjust="spacingAndGlyphs">╚══════════════════════════════════════════════════════════╝</text>
+</g>
+<g display="none"><animate attributeName="display" values="none;inline;none;none" keyTimes="0;0.5135;0.5405;1" dur="3.7s" calcMode="discrete" repeatCount="indefinite"/>
+<text x="16" y="28" textLength="504.0" lengthAdjust="spacingAndGlyphs">╔══════════════════════════════════════════════════════════╗</text>
+<text x="16" y="44" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="60" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="76" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="92" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="108" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="124" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="140" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="156" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="172" textLength="504.0" lengthAdjust="spacingAndGlyphs">║               __      __            .__       .___._.    ║</text>
+<text x="16" y="188" textLength="504.0" lengthAdjust="spacingAndGlyphs">║              /  \    /  \___________|  |    __| _/| |    ║</text>
+<text x="16" y="204" textLength="504.0" lengthAdjust="spacingAndGlyphs">║              \   \/\/   /  _ \_  __ \  |   / __ | | |    ║</text>
+<text x="16" y="220" textLength="504.0" lengthAdjust="spacingAndGlyphs">║               \        (  &lt;_&gt; )  | \/  |__/ /_/ |  \|    ║</text>
+<text x="16" y="236" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     /\  /\  /\ \__/\  / \____/|__|  |____/\____ |  __    ║</text>
+<text x="16" y="252" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     \/  \/  \/      \/                         \/  \/    ║</text>
+<text x="16" y="268" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="284" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="300" textLength="504.0" lengthAdjust="spacingAndGlyphs">╚══════════════════════════════════════════════════════════╝</text>
+</g>
+<g display="none"><animate attributeName="display" values="none;inline;none;none" keyTimes="0;0.5405;0.5676;1" dur="3.7s" calcMode="discrete" repeatCount="indefinite"/>
+<text x="16" y="28" textLength="504.0" lengthAdjust="spacingAndGlyphs">╔══════════════════════════════════════════════════════════╗</text>
+<text x="16" y="44" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="60" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="76" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="92" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="108" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="124" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="140" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="156" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="172" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="188" textLength="504.0" lengthAdjust="spacingAndGlyphs">║               __      __            .__       .___._.    ║</text>
+<text x="16" y="204" textLength="504.0" lengthAdjust="spacingAndGlyphs">║              /  \    /  \___________|  |    __| _/| |    ║</text>
+<text x="16" y="220" textLength="504.0" lengthAdjust="spacingAndGlyphs">║              \   \/\/   /  _ \_  __ \  |   / __ | | |    ║</text>
+<text x="16" y="236" textLength="504.0" lengthAdjust="spacingAndGlyphs">║               \        (  &lt;_&gt; )  | \/  |__/ /_/ |  \|    ║</text>
+<text x="16" y="252" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     /\  /\  /\ \__/\  / \____/|__|  |____/\____ |  __    ║</text>
+<text x="16" y="268" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     \/  \/  \/      \/                         \/  \/    ║</text>
+<text x="16" y="284" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="300" textLength="504.0" lengthAdjust="spacingAndGlyphs">╚══════════════════════════════════════════════════════════╝</text>
+</g>
+<g display="none"><animate attributeName="display" values="none;inline;none" keyTimes="0;0.5676;1" dur="3.7s" calcMode="discrete" repeatCount="indefinite"/>
+<text x="16" y="28" textLength="504.0" lengthAdjust="spacingAndGlyphs">╔══════════════════════════════════════════════════════════╗</text>
+<text x="16" y="44" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="60" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="76" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="92" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="108" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="124" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="140" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="156" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="172" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="188" textLength="504.0" lengthAdjust="spacingAndGlyphs">║                                                          ║</text>
+<text x="16" y="204" textLength="504.0" lengthAdjust="spacingAndGlyphs">║               __      __            .__       .___._.    ║</text>
+<text x="16" y="220" textLength="504.0" lengthAdjust="spacingAndGlyphs">║              /  \    /  \___________|  |    __| _/| |    ║</text>
+<text x="16" y="236" textLength="504.0" lengthAdjust="spacingAndGlyphs">║              \   \/\/   /  _ \_  __ \  |   / __ | | |    ║</text>
+<text x="16" y="252" textLength="504.0" lengthAdjust="spacingAndGlyphs">║               \        (  &lt;_&gt; )  | \/  |__/ /_/ |  \|    ║</text>
+<text x="16" y="268" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     /\  /\  /\ \__/\  / \____/|__|  |____/\____ |  __    ║</text>
+<text x="16" y="284" textLength="504.0" lengthAdjust="spacingAndGlyphs">║     \/  \/  \/      \/                         \/  \/    ║</text>
+<text x="16" y="300" textLength="504.0" lengthAdjust="spacingAndGlyphs">╚══════════════════════════════════════════════════════════╝</text>
+</g>
+</svg>
